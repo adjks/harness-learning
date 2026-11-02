@@ -43,6 +43,10 @@
 - [Google Cloud: Agent Factory harness recap](https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-agent-harnesses-shifting-left-and-autonomous-coding)
 - [Harness: Scaling source control and CI for AI coding agents](https://www.harness.io/blog/when-code-stops-being-the-bottleneck)
 - [Infobip: A phased workflow for operating LLM-based coding agents](https://arxiv.org/abs/2608.30701)
+- [GitHub: connected Copilot cloud experience](https://github.blog/changelog/2026-10-28-work-from-anywhere-with-a-new-connected-copilot-cloud-experience/)
+- [GitHub: Agentic Workflows GA](https://github.blog/changelog/2026-10-28-github-agentic-workflows-generally-available)
+- [GitHub: shared Copilot Automations](https://github.blog/changelog/2026-10-28-build-shared-workflows-for-your-team-with-copilot-automations/)
+- [GitHub: repository plugin defaults and enterprise controls](https://github.blog/changelog/2026-10-28-repository-plugin-defaults-and-enterprise-plugin-controls-generally-available/)
 
 ## GitHub 趋势入口
 
@@ -73,6 +77,9 @@
 - [October Harness](https://github.com/october-dev/october-harness)
 - [ai-memory](https://github.com/akitaonrails/ai-memory)
 - [Headroom](https://github.com/headroomlabs-ai/headroom)
+- [Skill Recorder](https://github.com/microsoft/skill-recorder)
+- [SkillSpector](https://github.com/NVIDIA/SkillSpector)
+- [ThinkRail](https://github.com/JetBrains/thinkrail)
 
 采集时保持增量：如果某个趋势仓库、文章、官方文档或论文已经在 `weekly/` 中详细拆解过，后续周报默认跳过；只有出现重大更新、新 release、新案例或新的实践争议时才再次纳入，并标注新增点。
 
