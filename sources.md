@@ -47,6 +47,9 @@
 - [GitHub: Agentic Workflows GA](https://github.blog/changelog/2026-10-28-github-agentic-workflows-generally-available)
 - [GitHub: shared Copilot Automations](https://github.blog/changelog/2026-10-28-build-shared-workflows-for-your-team-with-copilot-automations/)
 - [GitHub: repository plugin defaults and enterprise controls](https://github.blog/changelog/2026-10-28-repository-plugin-defaults-and-enterprise-plugin-controls-generally-available/)
+- [OpenAI: Building an AI-native engineering team](https://cdn.openai.com/business-guides-and-resources/building-an-ai-native-engineering-team.pdf)
+- [GitHub: Copilot code review adaptive effort, secret detection, and outcomes](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more/)
+- [GitHub: Copilot weekly releases — November 9](https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9/)
 
 ## GitHub 趋势入口
 
@@ -80,6 +83,7 @@
 - [Skill Recorder](https://github.com/microsoft/skill-recorder)
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector)
 - [ThinkRail](https://github.com/JetBrains/thinkrail)
+- [Plannotator](https://github.com/backnotprop/plannotator)
 
 采集时保持增量：如果某个趋势仓库、文章、官方文档或论文已经在 `weekly/` 中详细拆解过，后续周报默认跳过；只有出现重大更新、新 release、新案例或新的实践争议时才再次纳入，并标注新增点。
 
