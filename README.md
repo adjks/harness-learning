@@ -2,6 +2,7 @@
 
 ## Latest Weekly Note
 
+- [2026-12-12 — event-driven recovery, policy ceilings, and evidence-led routing](weekly/2026-12-12.md)
 - [2026-11-24 — approval state machines, risk-bound review, and resumable attention](weekly/2026-11-24.md)
 - [2026-11-02 — resumable sessions, controlled automation, and skill supply chains](weekly/2026-11-02.md)
 - [2026-10-27 — agent-scale throughput, phased work, and reversible context](weekly/2026-10-27.md)

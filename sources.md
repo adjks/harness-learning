@@ -50,6 +50,9 @@
 - [OpenAI: Building an AI-native engineering team](https://cdn.openai.com/business-guides-and-resources/building-an-ai-native-engineering-team.pdf)
 - [GitHub: Copilot code review adaptive effort, secret detection, and outcomes](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more/)
 - [GitHub: Copilot weekly releases — November 9](https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9/)
+- [OpenAI: Performance Factory](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/)
+- [Anthropic: Claude changelog](https://claude.com/changelog?product=claude-code&product=claude-developer-platform&product=claude-managed-agents)
+- [Thoughtworks: Technology Radar Vol.35](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf)
 
 ## GitHub 趋势入口
 
@@ -84,6 +87,10 @@
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector)
 - [ThinkRail](https://github.com/JetBrains/thinkrail)
 - [Plannotator](https://github.com/backnotprop/plannotator)
+- [MiniMax Code](https://github.com/MiniMax-AI/minimax-code)
+- [Weave Router](https://github.com/weave-os/router)
+
+上述两项于 2026-12-12 首次核验；`MiniMax Code` 的作者技术报告见 [arXiv:2612.13801](https://arxiv.org/abs/2612.13801)。
 
 采集时保持增量：如果某个趋势仓库、文章、官方文档或论文已经在 `weekly/` 中详细拆解过，后续周报默认跳过；只有出现重大更新、新 release、新案例或新的实践争议时才再次纳入，并标注新增点。
 

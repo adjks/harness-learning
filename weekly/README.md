@@ -2,6 +2,7 @@
 
 ## Latest
 
+- [2026-12-12 — event-driven recovery, policy ceilings, and evidence-led routing](2026-12-12.md)
 - [2026-11-24 — approval state machines, risk-bound review, and resumable attention](2026-11-24.md)
 - [2026-11-02 — resumable sessions, controlled automation, and skill supply chains](2026-11-02.md)
 - [2026-10-27 — agent-scale throughput, phased work, and reversible context](2026-10-27.md)
@@ -42,6 +43,7 @@
 
 当前周报：
 
+- [2026-12-12.md](2026-12-12.md)
 - [2026-11-24.md](2026-11-24.md)
 - [2026-11-02.md](2026-11-02.md)
 - [2026-10-27.md](2026-10-27.md)
