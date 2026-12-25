@@ -134,3 +134,11 @@
 - dynamic workflows coding agent
 - worktree agent workflow
 - agent governance isolate scope approve
+
+## 2026-12-25 新增资料
+
+- [A harness for evaluating coding agents that build surrogate models](https://arxiv.org/abs/2612.39727)
+- [deepsense.ai: Nine harness patterns](https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/)
+- [Thoughtworks: Engineering the harness](https://www.thoughtworks.com/insights/blog/architecture/engineering-the-harness-a-practical-pattern-for-reliable-coding-agents)
+- [Working with Coding and Team AI Agents](https://blog.sant.sh/coding-and-team-assistants)
+- [AI Agent Governance with Formal Verification](https://arxiv.org/abs/2612.19882)

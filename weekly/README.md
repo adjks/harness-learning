@@ -2,6 +2,8 @@
 
 ## Latest
 
+- [2026-12-25 — independent verification, bounded tasks, and enforceable policies](2026-12-25.md)
+
 - [2026-12-12 — event-driven recovery, policy ceilings, and evidence-led routing](2026-12-12.md)
 - [2026-11-24 — approval state machines, risk-bound review, and resumable attention](2026-11-24.md)
 - [2026-11-02 — resumable sessions, controlled automation, and skill supply chains](2026-11-02.md)
@@ -42,6 +44,8 @@
 - 每篇周报应包含一个“本周新增资料”小节，避免把历史资料和新增资料混在一起。
 
 当前周报：
+
+- [2026-12-25.md](2026-12-25.md)
 
 - [2026-12-12.md](2026-12-12.md)
 - [2026-11-24.md](2026-11-24.md)
